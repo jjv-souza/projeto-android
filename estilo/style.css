@@ -53,7 +53,7 @@ header > p {
     max-width: 500px;
     margin: auto;
     text-shadow: 5px 5px 0px rgba(0, 0, 0, 0.185);
-    margin-bottom: 20px;
+    padding-bottom: 50px;
 }
 
 nav {
